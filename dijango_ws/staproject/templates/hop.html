@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Django Page</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <h1>Welcome to My Django Website</h1>
+
+    <p>This page is using static CSS and images.</p>
+
+    <!-- Image from static -->
+    {% comment %} <img src="{% static 'images/banner.png' %}" alt="Banner Image" width="300"> {% endcomment %}
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+a=frozenset({288,346,89,7378})
+b=frozenset((32878979872,489398,349498,3090448))
+# b=list(a)
+print(type(b))
+print(a.issuperset(b))
